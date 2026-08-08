@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(python3 /private/tmp/claude-501/-Users-trima-spark-learning/87636196-9bb6-4d79-9294-1224791563b2/scratchpad/build_notebook.py)",
+      "Bash(rm /private/tmp/claude-501/-Users-trima-spark-learning/87636196-9bb6-4d79-9294-1224791563b2/scratchpad/build_notebook.py)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git rm *)"
+    ]
+  }
+}
